@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Databricks CLI sync state
+.databricks/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+
+# Claude Code local settings
+.claude/
+
+# Session notes (not part of the app)
+previous-context.md
+DESIGN-NOTES.md
+
+# Environment / secrets
+.env
+*.env

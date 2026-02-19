@@ -1,0 +1,6 @@
+command: ["uv", "run", "custom-mcp-server"]
+env:
+  - name: "TAVILY_API_KEY"
+    value_from:
+      secret_scope: "tavily"
+      secret_key: "api-key"
