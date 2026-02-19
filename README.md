@@ -91,12 +91,6 @@ uv run custom-mcp-server
 
 The MCP endpoint is available at `http://localhost:8000/mcp`.
 
-### Run integration tests
-
-```bash
-uv run pytest tests/ -v
-```
-
 ## Project Structure
 
 ```
@@ -105,10 +99,9 @@ server/
 ├── main.py         # Entry point (uvicorn runner)
 ├── tools.py        # Tavily MCP tool definitions
 └── utils.py        # Databricks auth helpers
+static/index.html   # App landing page
 app.yaml            # Databricks Apps deployment config
 pyproject.toml      # Dependencies and build config
-tests/              # Integration tests
-scripts/dev/        # Developer utilities (local testing, OAuth token generation)
 ```
 
 ## Customization
